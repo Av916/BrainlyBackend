@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    /* Project structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+    /* Language & runtime */
+    "target": "es2020",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    /* Interop */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    /* Type safety */
+    "strict": true,
+    "noUnusedLocals": true,
+    /* Output & debugging */
+    "sourceMap": true,
+    /* Performance */
+    "skipLibCheck": true,
+    /* Node globals (process, __dirname, etc.) */
+    "types": [
+      "node"
+    ]
+  },
+  "include": [
+    "src/**/*",
+    "src/types/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
